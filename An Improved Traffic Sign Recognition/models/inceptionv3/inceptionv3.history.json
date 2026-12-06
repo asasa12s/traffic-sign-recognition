@@ -1,0 +1,197 @@
+{
+    "model": "InceptionV3",
+    "training_images": 8000,
+    "validation_images": 7842,
+    "num_classes": 43,
+    "image_size": [
+        299,
+        299
+    ],
+    "batch_size": 64,
+    "head_epochs": 8,
+    "fine_tune_epochs": 12,
+    "planned_epochs": 20,
+    "epochs_recorded": 20,
+    "epochs": [
+        {
+            "epoch": 1,
+            "stage": "head_training",
+            "accuracy": 0.36262500286102295,
+            "val_accuracy": 0.5767661333084106,
+            "loss": 2.53896427154541,
+            "val_loss": 1.5741478204727173,
+            "learning_rate": 0.0005000000237487257
+        },
+        {
+            "epoch": 2,
+            "stage": "head_training",
+            "accuracy": 0.5814999938011169,
+            "val_accuracy": 0.6740627288818359,
+            "loss": 1.4411181211471558,
+            "val_loss": 1.1867566108703613,
+            "learning_rate": 0.0005000000237487257
+        },
+        {
+            "epoch": 3,
+            "stage": "head_training",
+            "accuracy": 0.6596249938011169,
+            "val_accuracy": 0.7013517022132874,
+            "loss": 1.1148767471313477,
+            "val_loss": 1.0253928899765015,
+            "learning_rate": 0.0005000000237487257
+        },
+        {
+            "epoch": 4,
+            "stage": "head_training",
+            "accuracy": 0.7098749876022339,
+            "val_accuracy": 0.7804131507873535,
+            "loss": 0.9373370409011841,
+            "val_loss": 0.7840296030044556,
+            "learning_rate": 0.0005000000237487257
+        },
+        {
+            "epoch": 5,
+            "stage": "head_training",
+            "accuracy": 0.7437499761581421,
+            "val_accuracy": 0.7778627872467041,
+            "loss": 0.792752206325531,
+            "val_loss": 0.785347580909729,
+            "learning_rate": 0.0005000000237487257
+        },
+        {
+            "epoch": 6,
+            "stage": "head_training",
+            "accuracy": 0.7722499966621399,
+            "val_accuracy": 0.7915072441101074,
+            "loss": 0.7228045463562012,
+            "val_loss": 0.744575560092926,
+            "learning_rate": 0.0005000000237487257
+        },
+        {
+            "epoch": 7,
+            "stage": "head_training",
+            "accuracy": 0.7847499847412109,
+            "val_accuracy": 0.8114001750946045,
+            "loss": 0.6629539132118225,
+            "val_loss": 0.6720473766326904,
+            "learning_rate": 0.0005000000237487257
+        },
+        {
+            "epoch": 8,
+            "stage": "head_training",
+            "accuracy": 0.7986249923706055,
+            "val_accuracy": 0.8031114339828491,
+            "loss": 0.639528751373291,
+            "val_loss": 0.6788034439086914,
+            "learning_rate": 0.0005000000237487257
+        },
+        {
+            "epoch": 9,
+            "stage": "fine_tuning",
+            "accuracy": 0.828499972820282,
+            "val_accuracy": 0.8502932786941528,
+            "loss": 0.5364950299263,
+            "val_loss": 0.553991973400116,
+            "learning_rate": 9.999999747378752e-06
+        },
+        {
+            "epoch": 10,
+            "stage": "fine_tuning",
+            "accuracy": 0.8450000286102295,
+            "val_accuracy": 0.8589645624160767,
+            "loss": 0.475915789604187,
+            "val_loss": 0.5174745321273804,
+            "learning_rate": 9.999999747378752e-06
+        },
+        {
+            "epoch": 11,
+            "stage": "fine_tuning",
+            "accuracy": 0.8516250252723694,
+            "val_accuracy": 0.8698036074638367,
+            "loss": 0.4506191313266754,
+            "val_loss": 0.4921308755874634,
+            "learning_rate": 9.999999747378752e-06
+        },
+        {
+            "epoch": 12,
+            "stage": "fine_tuning",
+            "accuracy": 0.875249981880188,
+            "val_accuracy": 0.872098982334137,
+            "loss": 0.4040975570678711,
+            "val_loss": 0.4757022559642792,
+            "learning_rate": 9.999999747378752e-06
+        },
+        {
+            "epoch": 13,
+            "stage": "fine_tuning",
+            "accuracy": 0.8757500052452087,
+            "val_accuracy": 0.8765621185302734,
+            "loss": 0.3943689465522766,
+            "val_loss": 0.4563356041908264,
+            "learning_rate": 9.999999747378752e-06
+        },
+        {
+            "epoch": 14,
+            "stage": "fine_tuning",
+            "accuracy": 0.8778749704360962,
+            "val_accuracy": 0.8833205699920654,
+            "loss": 0.3703354001045227,
+            "val_loss": 0.4399566948413849,
+            "learning_rate": 9.999999747378752e-06
+        },
+        {
+            "epoch": 15,
+            "stage": "fine_tuning",
+            "accuracy": 0.8899999856948853,
+            "val_accuracy": 0.8909717202186584,
+            "loss": 0.3456326127052307,
+            "val_loss": 0.42034056782722473,
+            "learning_rate": 9.999999747378752e-06
+        },
+        {
+            "epoch": 16,
+            "stage": "fine_tuning",
+            "accuracy": 0.893875002861023,
+            "val_accuracy": 0.8895689845085144,
+            "loss": 0.3296907842159271,
+            "val_loss": 0.4175460934638977,
+            "learning_rate": 9.999999747378752e-06
+        },
+        {
+            "epoch": 17,
+            "stage": "fine_tuning",
+            "accuracy": 0.8986250162124634,
+            "val_accuracy": 0.8960724472999573,
+            "loss": 0.3137822151184082,
+            "val_loss": 0.39584362506866455,
+            "learning_rate": 9.999999747378752e-06
+        },
+        {
+            "epoch": 18,
+            "stage": "fine_tuning",
+            "accuracy": 0.9086250066757202,
+            "val_accuracy": 0.8986228108406067,
+            "loss": 0.2918362617492676,
+            "val_loss": 0.39234569668769836,
+            "learning_rate": 9.999999747378752e-06
+        },
+        {
+            "epoch": 19,
+            "stage": "fine_tuning",
+            "accuracy": 0.9086250066757202,
+            "val_accuracy": 0.9024483561515808,
+            "loss": 0.29026147723197937,
+            "val_loss": 0.3770162761211395,
+            "learning_rate": 9.999999747378752e-06
+        },
+        {
+            "epoch": 20,
+            "stage": "fine_tuning",
+            "accuracy": 0.9146249890327454,
+            "val_accuracy": 0.9049987196922302,
+            "loss": 0.27709856629371643,
+            "val_loss": 0.3675948977470398,
+            "learning_rate": 9.999999747378752e-06
+        }
+    ]
+}
