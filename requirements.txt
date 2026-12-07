@@ -6,3 +6,4 @@ tensorflow
 streamlit
 pillow
 argparse
+streamlit-webrtc
