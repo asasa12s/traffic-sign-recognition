@@ -1,6 +1,3 @@
-
-"""Image upload and automatic camera input for traffic sign recognition."""
-
 import threading
 
 import streamlit as st
@@ -198,15 +195,24 @@ def render_camera_input():
                 "audio": False,
             },
             media_toggle_controls=False,
+
+            # Free STUN servers.
+            # No TURN account or credentials required.
             rtc_configuration={
                 "iceServers": [
                     {
                         "urls": [
                             "stun:stun.l.google.com:19302"
                         ]
-                    }
+                    },
+                    {
+                        "urls": [
+                            "stun:stun.cloudflare.com:3478"
+                        ]
+                    },
                 ]
             },
+
             video_html_attrs={
                 "autoPlay": True,
                 "controls": False,
