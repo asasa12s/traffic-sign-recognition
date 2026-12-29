@@ -1,9 +1,8 @@
-numpy
+tensorflow==2.21.0
+numpy==2.1.3
 pandas
 matplotlib
 seaborn
-tensorflow
 streamlit
-pillow
-argparse
+Pillow
 streamlit-webrtc
